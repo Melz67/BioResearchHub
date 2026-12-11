@@ -88,6 +88,10 @@ BioResearchHub/
 
 ## Screenshots
 
+### Login Page
+
+![BioResearchHub Login](screenshots/login.jpeg)
+
 ### Dashboard
 
 ![Dashboard](screenshots/dashboard.jpeg)
