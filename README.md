@@ -1,66 +1,143 @@
-# BioResearch Hub (MVP)
+# BioResearchHub 🧬
 
-Local research project management: projects, team, tasks, meetings, dashboard, Excel/CSV export.
+**Research Project Management System for Bioinformatics Teams**
 
-## Run on Windows
+BioResearchHub is a web-based application designed to help scientific research teams organize projects, manage team members, assign tasks, document meetings, and monitor research progress through a centralized workspace.
 
-1. Install Python 3.11 or newer from https://www.python.org/downloads/ and tick **Add python.exe to PATH**.
-2. Extract the zip, for example to `E:\BioResearchHub`.
-3. Double-click **run.bat**. The first run needs internet and takes a few minutes.
-4. The browser opens at http://localhost:8501. Keep the black window open while you work. Close it to stop.
+## ✨ Features
 
-Manual alternative (PowerShell, inside the project folder):
+- **Dashboard:** Overview of projects, tasks, and progress.
+- **Project Management:** Create and organize research projects.
+- **Task Management:** Assign tasks and track completion.
+- **Meeting Management:** Record meeting notes, decisions, and action items.
+- **Team Management:** Manage team members and project access.
+- **Reports:** Export research management data to Excel and CSV.
+- **Settings:** Manage application settings and user passwords.
 
-```powershell
-py -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m streamlit run app.py
+## 🖥️ Screenshots
+
+Screenshots of the application will be added here.
+
+<!--
+![Dashboard](screenshots/dashboard.png)
+![Projects](screenshots/projects.png)
+![Tasks](screenshots/tasks.png)
+![Meetings](screenshots/meetings.png)
+![Team](screenshots/team.png)
+![Reports](screenshots/reports.png)
+![Settings](screenshots/settings.png)
+-->
+
+## 🛠️ Technology Stack
+
+- Python
+- Streamlit
+- SQLite
+- Pandas
+- Git & GitHub
+
+## 🚀 Installation
+
+### Requirements
+
+- Python 3.11 or newer.
+
+### Run on Windows
+
+1. Clone or download the repository.
+2. Run `run.bat`.
+3. Wait for dependencies to install.
+4. Open `http://localhost:8501` in your browser.
+
+### Manual Installation
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run app.py
 ```
 
-## First sign-in
+## 🔐 First Sign-in
 
-| Role | Username | Password |
-|---|---|---|
-| PI | heba | heba123 |
-| Research Assistant | mohamed | mohamed123 |
+| Role                   | Username | Password   |
+| ---------------------- | -------- | ---------- |
+| Principal Investigator | heba     | heba123    |
+| Research Assistant     | mohamed  | mohamed123 |
 
-Change both passwords in **Settings**.
+**Important:** Change the default passwords immediately after the first sign-in. Do not use these demo credentials in a publicly deployed instance.
 
-## How to
+## 📁 Project Structure
 
-| Task | Where |
-|---|---|
-| Add a project | Projects → Add project |
-| Add a user | Team → Add member (set a password so they can sign in) |
-| Give a member access to a project | Team → Edit → Projects |
-| Allow someone to add meeting notes | Team → Edit → Allowed to add meeting notes |
-| Assign a task | Tasks → New task |
-| Record a meeting | Meetings → New meeting |
-| Export | Reports |
+```text
+BioResearchHub/
+├── .streamlit/
+├── data/
+├── utils/
+├── views/
+├── app.py
+├── auth.py
+├── database.py
+├── ui.py
+├── requirements.txt
+├── run.bat
+└── README.md
+```
 
-## Notes
 
-- Data is stored in `data/biohub.db`, created automatically with the three sample projects on first run.
-  Copy this file to back up. Delete it to start again (all data is lost).
-- Progress = completed tasks / total tasks. It cannot be edited by hand.
-- Archived projects are hidden from the dashboard and task lists, but stay in exports.
-- The app is reachable only from this computer. Each computer running it has its own separate database.
 
-## Files
+## Screenshots
 
-| Path | Purpose |
-|---|---|
-| app.py | Entry point and navigation |
-| database.py | Tables, sample data, password hashing |
-| auth.py | Login and roles |
-| ui.py | Shared interface helpers |
-| views/ | One file per screen (named `views` so Streamlit does not auto-list them) |
-| utils/ | Calculations and exports |
+### Dashboard
 
-## Database relationships
+![Dashboard](screenshots/dashboard.jpeg)
 
-- team_members 1-1 users (login account)
-- projects many-many team_members through project_members
-- projects 1-many tasks, projects 1-many meetings
-- meetings many-many team_members through meeting_attendees
-- meetings 1-many meeting_action_items
+### Projects
+
+![Projects](screenshots/projects.jpeg)
+
+### Tasks
+
+![Tasks](screenshots/tasks.jpeg)
+
+### Meetings
+
+![Meetings](screenshots/meetings.jpeg)
+
+### Team
+
+![Team](screenshots/team.jpeg)
+
+### Reports
+
+![Reports](screenshots/reports.jpeg)
+
+### Settings
+
+![Settings](screenshots/settings.jpeg)
+
+## 💾 Data Storage
+
+- Data is stored locally in `data/biohub.db`.
+- The database is created automatically on first run.
+- Back up the database regularly.
+- Each computer running the application maintains its own database.
+
+## 🎯 Project Goal
+
+To provide a practical and centralized environment for coordinating scientific research activities, improving team collaboration, and tracking project progress.
+
+## 📌 Project Status
+
+**Minimum Viable Product (MVP) – Under Development**
+
+## 👨‍💻 Author
+
+**Mohamed Ahmed Elzonkorany**
+
+- GitHub: [Melz67](https://github.com/Melz67)
+- LinkedIn: [Mohamed El-Zonkorany](https://www.linkedin.com/in/mohamed-elzonkorany-41440627a/)
+
+---
+
+*BioResearchHub – Organizing Research, Connecting Teams, Tracking Progress.*
