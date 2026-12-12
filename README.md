@@ -14,19 +14,7 @@ BioResearchHub is a web-based application designed to help scientific research t
 - **Reports:** Export research management data to Excel and CSV.
 - **Settings:** Manage application settings and user passwords.
 
-## 🖥️ Screenshots
 
-Screenshots of the application will be added here.
-
-<!--
-![Dashboard](screenshots/dashboard.png)
-![Projects](screenshots/projects.png)
-![Tasks](screenshots/tasks.png)
-![Meetings](screenshots/meetings.png)
-![Team](screenshots/team.png)
-![Reports](screenshots/reports.png)
-![Settings](screenshots/settings.png)
--->
 
 ## 🛠️ Technology Stack
 
@@ -85,8 +73,7 @@ BioResearchHub/
 ```
 
 
-
-## Screenshots
+## 🖥️ Screenshots
 
 ### Login Page
 
